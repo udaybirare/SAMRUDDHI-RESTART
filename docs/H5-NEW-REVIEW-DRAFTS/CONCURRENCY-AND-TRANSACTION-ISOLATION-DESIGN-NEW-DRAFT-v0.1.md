@@ -87,3 +87,10 @@ Candidate mechanisms may be compared during technical review, but none is select
 This document does not select SQL Server isolation levels, row/table locking, optimistic concurrency tokens, distributed locks, unique indexes, retry counts or other implementation details. It does not authorize code, database, API, RLS, Edge Function, migration, tests or deployment. It does not close H5, FIND-07 or Gate 1.
 
 **Current disposition: OPEN — DESIGN INCOMPLETE.**
+
+
+## 10. Mandatory role and separation-of-duty guardrails
+
+The application role model is exactly **Platform Owner, Group Admin and Group Member**. Accounting, Maker, Checker, approval, period-control and audit duties are permissions or workflow assignments within these three roles; this draft must not create additional application roles. No person may approve a Financial Request they initiated. Group Admin authority remains limited to assigned Group scope. Exact role-to-permission assignments remain OPEN unless already explicitly directed by an Owner decision.
+
+The adopted H18 direction must also be preserved wherever timestamps are discussed: canonical system timestamps are stored in UTC, India-facing display uses Asia/Kolkata (IST), and Transaction Date remains a separate business-date value. Precision, database representation, event ordering, capture points and retry timestamp semantics remain technical design questions; this draft does not decide them.
