@@ -7,6 +7,10 @@
 - Consolidated Accounting Architecture v0.5: adopted as a conceptual accounting baseline; it does not finalize chart of accounts, journal/posting mechanics or account mappings.
 - Stage 2 Technical Architecture Baseline v1.0: Owner-approved planning baseline.
 - Owner and Platform Owner are the same person.
+- **Application role model: exactly three roles only — Platform Owner, Group Admin and Group Member. No additional application roles are permitted at this stage.**
+- Accounting/control responsibilities (entry creation, review, approval, period control and audit) are permissions or controlled workflows within the three roles, not separate roles. The labels Accountant, Finance Reviewer, Finance Approver, Period Controller and Auditor must not be implemented as additional roles.
+- Group Admin permissions are scoped to their own Group and limited by Owner-defined permission rules.
+- Group Member access is limited to their own personal activities and records, subject to Group rules.
 - Self-approval rule: no person may approve a Financial Request they initiated.
 - Financial year: 1 November through 31 October.
 - Current savings amount: ₹1,500, configurable by Owner according to Plan.
