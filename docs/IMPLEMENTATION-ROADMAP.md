@@ -2,12 +2,14 @@
 
 ## Stage 0 — repository and engineering foundation
 - [x] Initialize repository documentation and CI workflow.
-- [ ] Add application workspace after official compatibility verification.
+- [ ] Add application workspace after J6 proof-of-concept compatibility validation.
+- [x] Review current official framework, Supabase SSR, Cloudflare Workers and Capacitor documentation (J6 research review; see `docs/J6-FRAMEWORK-HOSTING-COMPATIBILITY-REVIEW-2026-12-31.md`).
+- [ ] Execute disposable non-production compatibility proof of concept; J6 remains OPEN until this passes.
 - [ ] Add formatter, lint, typecheck, unit-test and dependency-audit gates.
 - [ ] Establish environment and secret-management policy.
 
 ## Stage 1 — domain and security foundations
-- [ ] Verify adopted requirements clause-by-clause against the canonical source package.
+- [ ] Verify adopted requirements clause-by-clause against the canonical source package (source package not yet present in this repository).
 - [ ] Resolve identity mapping and detailed data architecture decisions.
 - [ ] Complete permission mapping and RLS policy design for exactly three roles: Platform Owner, Group Admin and Group Member. Do not create separate accounting/control roles.
 - [ ] Complete Group isolation threat model and security verification plan.
