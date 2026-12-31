@@ -32,13 +32,20 @@ The following selections were explicitly made by the Owner and accepted as Owner
 | CP-032 | A | Group Admin verifies Refunds; Platform Owner gives final approval. |
 | CP-033 | A | Group Admin prepares/reviews Group Closure requests; Platform Owner gives final approval. |
 
+| Q1 / J1 | A | FTA v1.4 designated governing version; prior versions treated as historical. |
+| Q2 / J3-H9 | A | Conduct a separate Formal Accounting Review before any CoA adoption; CoA adoption remains a later Owner decision. |
+| Q3 / OAR-17 | A | Retain exactly three application roles; accounting responsibilities are permissions/workflows within those roles. |
+| Q4 / OAR-07 | A | Retain Group Admin expense approval up to ₹5,000 per Expense; above ₹5,000 requires Platform Owner approval; self-approval prohibited. |
+| Q5 / OAR-18 | A | Use workflow-specific monetary thresholds; each numeric threshold requires explicit Owner approval. No new numeric amounts are set. |
+| Q6 / H18 | A | Store canonical system timestamps in UTC and display to India users in Asia/Kolkata; Transaction Date remains separate. |
+
 ## Controls preserved
 
 - The application has exactly three roles: Platform Owner, Group Admin, and Group Member.
 - No person may approve a Financial Request they initiated.
 - Group Admin authority is limited to their own Group.
 - Unresolved financial, accounting, evidence, and technical design gates must not be guessed or bypassed.
-- The decisions above do not close Gate 1 and do not establish that the canonical RTM or other governing registers have been updated.
+- The decisions above do not close Gate 1 and do not establish that the canonical RTM or other governing registers have been updated. Q1 resolves the J1 version-authority question in this repository's decision record; formal cross-document version references still require controlled reconciliation. Q6 selects the timezone direction, but H18 detailed technical design remains open.
 
 ## Reconciliation still required
 
@@ -46,6 +53,7 @@ The canonical source package (including the full RTM v0.6, Closure Planning Regi
 
 Next controlled work:
 1. Obtain/verify the canonical source package and hashes.
+2. Reconcile Q1–Q6 against the version-authority register, H18 design, OAR-07/OAR-17/OAR-18 and the relevant RTM rows.
 2. Reconcile each decision above against its exact RTM and CP row, preserving distinct requirement IDs.
 3. Reconcile the remaining CP-001–CP-041 dispositions, provenance conditions, independent verification findings, and Gate 1 evidence without inventing closure criteria.
 4. Complete the permitted non-financial engineering foundation while keeping gated financial workflows blocked.
