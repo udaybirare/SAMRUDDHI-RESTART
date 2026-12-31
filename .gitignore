@@ -1,0 +1,17 @@
+node_modules/
+.next/
+out/
+dist/
+build/
+coverage/
+.turbo/
+.wrangler/
+.capacitor/
+android/.gradle/
+android/app/build/
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db
+*.log
