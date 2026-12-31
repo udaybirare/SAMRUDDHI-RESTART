@@ -9,14 +9,14 @@
 ## Stage 1 — domain and security foundations
 - [ ] Verify adopted requirements clause-by-clause against the canonical source package.
 - [ ] Resolve identity mapping and detailed data architecture decisions.
-- [ ] Complete role/permission mapping and RLS policy design.
+- [ ] Complete permission mapping and RLS policy design for exactly three roles: Platform Owner, Group Admin and Group Member. Do not create separate accounting/control roles.
 - [ ] Complete Group isolation threat model and security verification plan.
 
 ## Stage 2 — non-financial foundation modules
 - [ ] Authentication and session management.
 - [ ] Customer/family and Member identity lifecycle.
 - [ ] Groups and membership workflows.
-- [ ] Admin and permission-management workflows.
+- [ ] Admin and permission-management workflows within the three-role model.
 - [ ] Audit and evidence foundations.
 
 ## Stage 3 — financial domain design and implementation
