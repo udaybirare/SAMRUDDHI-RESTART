@@ -22,7 +22,8 @@
 - [ ] Audit and evidence foundations.
 
 ## Stage 3 — financial domain design and implementation
-- [ ] Close H5, H8, H9/J3, H15, H17, H18 and OAR dependencies.
+- [ ] Complete H18 technical specification and verification against the Owner-selected UTC storage / Asia-Kolkata display direction.
+- [ ] Close H5, H8, H9/J3, H15, H17, H19, H20 and remaining OAR dependencies.
 - [ ] Complete approved chart of accounts and posting model.
 - [ ] Implement savings and loan workflows only against approved designs.
 - [ ] Add atomic, idempotent, concurrency-safe posting and reversal operations.
