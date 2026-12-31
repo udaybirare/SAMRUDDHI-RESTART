@@ -1,10 +1,10 @@
 # SAMRUDDHI — Manual UPI Evidence and Admin Verification Policy
 
 **Document ID:** SAM-POL-PAY-001  
-**Version:** 0.2  
+**Version:** 0.3  
 **Date:** 31 December 2026  
 **Status:** DRAFT FOR OWNER REVIEW — NOT APPROVED  
-**Supersedes for review purposes:** v0.1 (preserved unchanged)  
+**Supersedes for review purposes:** v0.2 (preserved unchanged)  
 **Related requirements:** CP-020 / REQ-08-041; CP-034 / REQ-03-057; CP-035 / REQ-04-029; CP-036 / REQ-06-015  
 **Governing direction:** FTA v1.4, H8; OR-CA-06  
 **Implementation:** NOT AUTHORIZED BY THIS DRAFT
@@ -13,7 +13,7 @@
 
 Define the manual UPI evidence-submission, Group Admin verification, reconciliation and exception-handling policy required by H8.
 
-This version integrates the already recorded H8 Owner Decisions into the operative policy text and corrects document structure. It is an editorially consolidated review draft, not a new Owner Decision, policy approval, or implementation authorization.
+This version makes two status-label corrections identified by the H8 v0.2 consistency review: it labels the H8-OD-02 applicable reason/note and audit-history requirement, and the H8-OD-05 required reconciliation record fields, as recorded Owner Decisions. It is an editorial revision only, not a new Owner Decision, policy approval, or implementation authorization.
 
 The current planned UPI collection arrangement is manual UPI ID and QR code, with the Member paying through their own UPI application. This policy does not assume an automated UTR/reference workflow.
 
@@ -82,7 +82,7 @@ Do not request or store UPI PIN, OTP, passwords, full banking credentials, or ot
    - **Verified** — evidence sufficiently matches the payment and receiving-side information;
    - **Rejected** — evidence does not support the claim; or
    - **Needs clarification** — evidence is incomplete or ambiguous.
-5. **PROPOSED — NOT APPROVED:** Rejection or clarification should include a reason code and explanatory note. The Member cannot verify their own claim.
+5. **H8-OD-02 — OWNER DECISION RECORDED:** The Group Admin records the applicable reason/note and audit history with the verification outcome. **PROPOSED — NOT APPROVED:** A standardized reason-code catalogue may be considered separately; no mandatory reason-code taxonomy is established by H8-OD-02. The Member cannot verify their own claim.
 6. Where clarification is requested, the Member may provide additional or corrected evidence in accordance with the recorded H8-OD-04 decision in §6.
 7. A verified claim proceeds only to the separately controlled payment-posting process. Verification and accounting posting remain distinct events unless H5 explicitly designs and approves a controlled atomic boundary.
 
@@ -154,7 +154,7 @@ Evidence should be access-controlled and available only to roles with a legitima
 
 **H8-OD-05 — OWNER DECISION RECORDED (Option A):** Reconciliation is performed monthly for each Group. The assigned Group Admin prepares the monthly reconciliation, comparing manual UPI claims and verification outcomes with available receiving-side bank/UPI records and the Group payment register. The Platform Owner independently reviews and records monthly sign-off or returns the reconciliation for correction/clarification. Unmatched items and differences remain visible until resolved. Sign-off does not itself create, approve, or alter a receipt, ledger entry, journal, or financial posting.
 
-**PROPOSED — NOT APPROVED:** The reconciliation report may record the period, preparation date, preparer, matched and unmatched items/totals, identified differences and follow-up status.
+**H8-OD-05 — OWNER DECISION RECORDED:** The reconciliation record must identify the period, preparation date, preparer, matched items/totals, unmatched items/totals, identified differences and follow-up status. These are the fields expressly required by H8-OD-05. Any additional report fields beyond this list remain **PROPOSED — NOT APPROVED** unless separately approved.
 
 **OPEN DEPENDENCY — OAR-16 / H5:** Detailed evidence standards, matching keys, tolerances, unmatched ageing/escalation, corrections, sign-off evidence and operational-to-journal reconciliation remain open. Monthly sign-off does not resolve those details.
 
@@ -195,4 +195,4 @@ This v0.2 is submitted as a consolidated editorial review draft only. It is **no
 
 ---
 
-**End of policy draft — v0.2. DRAFT FOR OWNER REVIEW — NOT APPROVED.**
+**End of policy draft — v0.3. DRAFT FOR OWNER REVIEW — NOT APPROVED.**
