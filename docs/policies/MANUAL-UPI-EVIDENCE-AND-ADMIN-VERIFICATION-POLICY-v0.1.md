@@ -3,7 +3,7 @@
 **Document ID:** SAM-POL-PAY-001  
 **Version:** 0.1  
 **Date:** 31 December 2026  
-**Status:** DRAFT FOR OWNER REVIEW — NOT APPROVED  
+**Status:** DRAFT FOR OWNER REVIEW — PARTIALLY CLARIFIED; NOT APPROVED  
 **Related requirements:** CP-020 / REQ-08-041; CP-034 / REQ-03-057; CP-035 / REQ-04-029; CP-036 / REQ-06-015  
 **Governing direction:** FTA v1.4, H8; OR-CA-06  
 **Implementation:** NOT AUTHORIZED BY THIS DRAFT
@@ -137,13 +137,13 @@ The final reconciliation frequency, tolerances, sign-off and accounting treatmen
 
 | Decision ID | Question | Options / required clarification | Status |
 |---|---|---|---|
-| H8-OD-01 | UTR/reference field | A not required; B optional when visible; C required when available | OPEN |
+| H8-OD-01 | UTR/reference field | Option B — optional when visible; not mandatory when unavailable | OWNER DECISION RECORDED |
 | H8-OD-02 | Routine verification authority | Confirm Group Admin verification for assigned Group or specify a different control | OPEN |
 | H8-OD-03 | Exception escalation | Define which cases require Platform Owner review and final decision | OPEN |
 | H8-OD-04 | Member resubmission | Define whether/how many clarification resubmissions are allowed and any deadline | OPEN |
 | H8-OD-05 | Reconciliation sign-off | Confirm responsible role and frequency or refer to a separate approved reconciliation policy | OPEN |
 
-These are proposed decision questions, not new Owner Decision IDs. Formal IDs should be assigned only through the project’s decision-control process.
+H8-OD-01 is now a recorded Owner Decision. H8-OD-02 through H8-OD-05 remain open policy questions; no decision is implied for them.
 
 ## 11. Dependencies and exclusions
 
@@ -169,3 +169,8 @@ The H8 policy can be submitted for formal adoption only when:
 ---
 
 **End of draft — v0.1. NOT APPROVED.**
+
+
+## 13. Decision update — 31 December 2026
+
+H8-OD-01 Option B has been recorded as an Owner Decision in `docs/owner-decisions/H8-OD-01-UTR-REFERENCE-OPTIONAL.md`. The policy remains a draft and is not fully approved. Only the UTR/reference treatment is resolved; all other open H8 policy questions and dependencies remain open.
