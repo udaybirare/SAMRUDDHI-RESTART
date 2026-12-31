@@ -4,10 +4,20 @@ SAMRUDDHI is a bilingual (Marathi/English) web and Android application for famil
 
 ## Current status
 
-- Repository bootstrap only.
+- Repository bootstrap and governance documentation only.
 - No production database, Supabase project, secrets, migrations or financial posting functions are created by this commit.
 - Financial and security implementation must follow the adopted Requirements Baseline, FTA v1.4, Owner decisions and the approved technical design gates.
 - Open design/policy matters are explicitly tracked; do not guess business rules.
+
+## Role model — Owner decision
+
+SAMRUDDHI has exactly three application roles:
+
+1. **Platform Owner** — controls the overall platform. Project Owner and Platform Owner are the same person.
+2. **Group Admin** — administers their own Group and performs only the approvals permitted by the Owner-defined permission rules.
+3. **Group Member** — accesses their own savings, loans, repayments and other personal activities.
+
+No additional application roles are to be created at this stage. Accounting and control responsibilities (such as creating, reviewing, approving, period control and audit) must be implemented, where required, as permissions/workflows within these three roles—not as separate roles such as Accountant, Finance Reviewer, Finance Approver, Period Controller or Auditor. The self-approval prohibition remains mandatory.
 
 ## Planned platform
 
