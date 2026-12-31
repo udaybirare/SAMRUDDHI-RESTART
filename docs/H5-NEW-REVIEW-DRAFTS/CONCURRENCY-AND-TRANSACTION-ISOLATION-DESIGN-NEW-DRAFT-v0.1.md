@@ -89,7 +89,7 @@ This document does not select SQL Server isolation levels, row/table locking, op
 **Current disposition: OPEN — DESIGN INCOMPLETE.**
 
 
-## 10. Mandatory role and separation-of-duty guardrails
+## 9. Mandatory role and separation-of-duty guardrails
 
 The application role model is exactly **Platform Owner, Group Admin and Group Member**. Accounting, Maker, Checker, approval, period-control and audit duties are permissions or workflow assignments within these three roles; this draft must not create additional application roles. No person may approve a Financial Request they initiated. Group Admin authority remains limited to assigned Group scope. Exact role-to-permission assignments remain OPEN unless already explicitly directed by an Owner decision.
 
