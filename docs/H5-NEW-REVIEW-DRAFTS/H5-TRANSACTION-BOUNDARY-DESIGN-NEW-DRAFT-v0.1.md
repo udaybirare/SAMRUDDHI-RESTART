@@ -106,3 +106,10 @@ H5 transaction-boundary design cannot be marked complete until:
 This new draft is not the recovered historical `SAM-H5-DDS-001 v0.1`. It is not an Owner adoption record and does not authorize implementation, tests, migrations, deployment, project baseline changes, H5 closure, FIND-07 closure or Gate 1 closure.
 
 **Current disposition: OPEN — NOT READY FOR DESIGN APPROVAL.**
+
+
+## 10. Mandatory role and separation-of-duty guardrails
+
+The application role model is exactly **Platform Owner, Group Admin and Group Member**. Accounting, Maker, Checker, approval, period-control and audit duties are permissions or workflow assignments within these three roles; this draft must not create additional application roles. No person may approve a Financial Request they initiated. Group Admin authority remains limited to assigned Group scope. Exact role-to-permission assignments remain OPEN unless already explicitly directed by an Owner decision.
+
+The adopted H18 direction must also be preserved wherever timestamps are discussed: canonical system timestamps are stored in UTC, India-facing display uses Asia/Kolkata (IST), and Transaction Date remains a separate business-date value. Precision, database representation, event ordering, capture points and retry timestamp semantics remain technical design questions; this draft does not decide them.
