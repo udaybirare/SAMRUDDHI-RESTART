@@ -33,10 +33,10 @@ All operational details below are proposals, not adopted policy. The Owner must 
 | Role | Proposed responsibility | Boundary |
 |---|---|---|
 | Group Member | Submit payment claim and evidence for their own payment | Cannot mark a payment as verified or post a financial receipt |
-| Group Admin | Review evidence, compare it with the expected payment and record a verification outcome for the assigned Group | Cannot verify their own initiated/benefiting transaction where independence is required; cannot alter a posted financial record |
-| Platform Owner | Review escalated exceptions and oversee policy/audit access | Must not bypass evidence or audit controls |
+| Group Admin | Verify routine evidence for the assigned Group and record Verified / Rejected / Needs clarification with reasons and audit history | Cannot verify a claim where the Admin is claimant, beneficiary, or has a conflict of interest; cannot alter a posted financial record |
+| Platform Owner | Independently review claims referred because of a Group Admin conflict of interest; review escalated exceptions under H8-OD-03 when decided; oversee policy/audit access | Must not bypass evidence or audit controls |
 
-**Owner decision required:** Confirm whether Group Admin verification is sufficient for routine manual UPI receipts, and define which exception categories must be escalated to Platform Owner before a receipt is confirmed.
+**H8-OD-02 OWNER DECISION RECORDED — Option A:** The assigned Group Admin verifies routine manual UPI payment claims for that Group and records the verification outcome. The Member cannot verify their own claim. A Group Admin must refer a claim for independent Platform Owner review if the Admin is the claimant, beneficiary, or has a conflict of interest. This verification outcome is separate from financial posting; H5 remains controlling for receipt / journal posting. The complete exception categories remain subject to H8-OD-03.
 
 ## 4. Proposed evidence submission
 
@@ -70,14 +70,14 @@ Recommendation for review: Option B, because it may assist reconciliation withou
 
 1. Member submits a payment claim and evidence.
 2. System records the claim as **Submitted — Unverified**. It must not increase collected-payment totals or create a final financial posting merely because evidence was uploaded.
-3. Group Admin reviews the submitted fields and evidence against the expected payment details and the Group's available receiving-side records.
+3. The assigned Group Admin reviews the submitted fields and evidence against the expected payment details and the Group's available receiving-side records. If the Admin has a conflict of interest, the claim is referred to the Platform Owner for independent review.
 4. Group Admin records one outcome:
    - **Verified** — evidence sufficiently matches the payment and receiving-side information;
    - **Rejected** — evidence is invalid, mismatched, duplicated, or does not support the claim;
    - **Needs clarification** — evidence is incomplete or ambiguous.
-5. Rejection or clarification must include a reason code and explanatory note.
+5. Rejection or clarification must include a reason code and explanatory note. The Member cannot verify their own claim.
 6. Member is notified of the outcome and may submit additional evidence where allowed by the approved policy.
-7. A verified claim proceeds to the separately approved payment-posting process. Verification and accounting posting must remain distinct events unless H5 explicitly designs and approves a controlled atomic boundary.
+7. A verified claim proceeds to the separately approved payment-posting process. Verification and accounting posting must remain distinct events unless H5 explicitly designs and approves a controlled atomic boundary. A Group Admin's Verified outcome is not itself a final receipt or ledger posting.
 
 **Important:** The precise posting boundary, journal creation and failure handling remain subject to H5. This draft does not define journal mechanics.
 
@@ -138,12 +138,12 @@ The final reconciliation frequency, tolerances, sign-off and accounting treatmen
 | Decision ID | Question | Options / required clarification | Status |
 |---|---|---|---|
 | H8-OD-01 | UTR/reference field | Option B — optional when visible; not mandatory when unavailable | OWNER DECISION RECORDED |
-| H8-OD-02 | Routine verification authority | Confirm Group Admin verification for assigned Group or specify a different control | OPEN |
+| H8-OD-02 | Routine verification authority | Option A — assigned Group Admin verifies routine claims; conflict-of-interest claims go to Platform Owner; verification is distinct from H5 posting | OWNER DECISION RECORDED |
 | H8-OD-03 | Exception escalation | Define which cases require Platform Owner review and final decision | OPEN |
 | H8-OD-04 | Member resubmission | Define whether/how many clarification resubmissions are allowed and any deadline | OPEN |
 | H8-OD-05 | Reconciliation sign-off | Confirm responsible role and frequency or refer to a separate approved reconciliation policy | OPEN |
 
-H8-OD-01 is now a recorded Owner Decision. H8-OD-02 through H8-OD-05 remain open policy questions; no decision is implied for them.
+H8-OD-01 and H8-OD-02 are recorded Owner Decisions. H8-OD-03 through H8-OD-05 remain open policy questions; no decision is implied for them.
 
 ## 11. Dependencies and exclusions
 
@@ -174,3 +174,8 @@ The H8 policy can be submitted for formal adoption only when:
 ## 13. Decision update — 31 December 2026
 
 H8-OD-01 Option B has been recorded as an Owner Decision in `docs/owner-decisions/H8-OD-01-UTR-REFERENCE-OPTIONAL.md`. The policy remains a draft and is not fully approved. Only the UTR/reference treatment is resolved; all other open H8 policy questions and dependencies remain open.
+
+
+## 14. Decision update — H8-OD-02 — 31 December 2026
+
+Option A is recorded in `docs/owner-decisions/H8-OD-02-ROUTINE-VERIFICATION-AUTHORITY.md`. The assigned Group Admin verifies routine manual UPI claims for the assigned Group. Claims involving a Group Admin conflict of interest are referred to the Platform Owner for independent review. Verification remains separate from financial posting; H5 is not resolved by this decision. The complete H8 policy remains a draft and is not approved.
