@@ -19,7 +19,7 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          if find . -type f \\( -name ".env" -o -name ".env.*" \\) ! -name ".env.example" ! -path "./.git/*" | grep -q .; then
+          if find . -type f \( -name ".env" -o -name ".env.*" \) ! -name ".env.example" ! -path "./.git/*" | grep -q .; then
             echo "Unexpected environment file found. Keep secrets out of Git."
             exit 1
           fi
